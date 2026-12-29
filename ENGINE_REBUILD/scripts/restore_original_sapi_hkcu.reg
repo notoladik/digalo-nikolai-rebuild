@@ -1,0 +1,34 @@
+Windows Registry Editor Version 5.00
+
+; Optional, reversible repair for the original ELAN SAPI5 adapter.
+; This creates only a per-user token. It does not overwrite the existing
+; machine-wide EISE-NICOLAI16 entry that is currently mapped to the rewrite.
+
+[HKEY_CURRENT_USER\Software\Microsoft\Speech\Voices\Tokens\ELAN_Nikolai_Original]
+@="ELAN TTS Russian (Nicolai 16Khz) [original adapter]"
+"419"="ELAN TTS Russian (Nicolai 16Khz) [original adapter]"
+"CLSID"="{97C64D6B-4F2E-4EBA-8272-21780A562176}"
+"VoiceData"="NICOLAI16"
+
+[HKEY_CURRENT_USER\Software\Microsoft\Speech\Voices\Tokens\ELAN_Nikolai_Original\Attributes]
+"Name"="ELAN TTS Russian (Nicolai 16Khz) [original adapter]"
+"Language"="419"
+"Gender"="Male"
+"Age"="Adult"
+"Vendor"="ELAN Speech"
+"SamplesPerSec"=dword:00003e80
+
+; Explicit 32-bit view for the x86 capture probe and 32-bit SAPI clients.
+[HKEY_CURRENT_USER\Software\WOW6432Node\Microsoft\Speech\Voices\Tokens\ELAN_Nikolai_Original]
+@="ELAN TTS Russian (Nicolai 16Khz) [original adapter]"
+"419"="ELAN TTS Russian (Nicolai 16Khz) [original adapter]"
+"CLSID"="{97C64D6B-4F2E-4EBA-8272-21780A562176}"
+"VoiceData"="NICOLAI16"
+
+[HKEY_CURRENT_USER\Software\WOW6432Node\Microsoft\Speech\Voices\Tokens\ELAN_Nikolai_Original\Attributes]
+"Name"="ELAN TTS Russian (Nicolai 16Khz) [original adapter]"
+"Language"="419"
+"Gender"="Male"
+"Age"="Adult"
+"Vendor"="ELAN Speech"
+"SamplesPerSec"=dword:00003e80

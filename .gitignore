@@ -1,0 +1,49 @@
+# Proprietary original Digalo / ELAN files & voicebanks (NOT distributed)
+Elan/
+VOICE_DATA/
+DECOMPILED_SOURCES/
+Digalo 2000 Russian/
+voices/
+docs/reference_audio/
+
+# Local / private integrations & archives
+DISCORD_USERBOT/
+archive/
+dist/
+
+# Build directories & C++ artifacts
+ENGINE_REBUILD/build*/
+ENGINE_REBUILD/samples/
+ENGINE_REBUILD/.vs/
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+*.exp
+*.ilk
+*.idb
+*.tlog
+
+# Audio, voicebank binaries, & archives
+*.wav
+*.mp3
+*.ogg
+*.flac
+*.nvb
+*.dat
+*.ddb
+*.ddi
+*.zip
+*.7z
+*.rar
+
+# Python & IDE caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
